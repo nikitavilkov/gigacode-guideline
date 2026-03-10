@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Быстрый старт",
+    "slug": "start",
+    "order": 1,
+    "description": "Короткое введение в работу с GigaCode",
+    "path": "content/articles/start.md"
+  },
+  {
+    "title": "Установка и подключение",
+    "slug": "installation",
+    "order": 2,
+    "description": "Шаги установки GigaCode",
+    "path": "content/articles/installation.md"
+  },
+  {
+    "title": "Конфигурация и правила",
+    "slug": "configuration",
+    "order": 3,
+    "description": "Рекомендации по настройке GigaCode",
+    "path": "content/articles/configuration.md"
+  },
+  {
+    "title": "GigaCode Guide v1",
+    "slug": "gigacode-guide-v1",
+    "order": 4,
+    "description": "Полный гайд по работе с GigaCode",
+    "path": "content/articles/gigacode-guide-v1.md"
+  }
+]

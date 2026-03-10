@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GigaCode Guidelines</title>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <header class="topbar">
+      <button class="icon-btn" id="open-left" aria-label="Открыть список статей" aria-expanded="false">☰ Статьи</button>
+      <a class="brand" href="../guide/">GigaCode Guidelines</a>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="open-right" aria-label="Открыть оглавление" aria-expanded="false"># Оглавление</button>
+        <label class="theme-select-wrap" for="theme-select">Тема</label>
+        <select id="theme-select" aria-label="Переключатель темы">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </div>
+    </header>
+
+    <aside class="sidebar left" id="left-sidebar" aria-label="Список статей">
+      <div class="sidebar-header">
+        <h2>Статьи</h2>
+        <button class="icon-btn close-btn" data-close="left" aria-label="Закрыть список статей">✕</button>
+      </div>
+      <nav>
+        <ul id="articles-list"></ul>
+      </nav>
+    </aside>
+
+    <main class="content" id="content" tabindex="-1">
+      <article id="article-content"></article>
+    </main>
+
+    <aside class="sidebar right" id="right-sidebar" aria-label="Оглавление текущей статьи">
+      <div class="sidebar-header">
+        <h2>В статье</h2>
+        <button class="icon-btn close-btn" data-close="right" aria-label="Закрыть оглавление">✕</button>
+      </div>
+      <nav>
+        <ul id="toc-list"></ul>
+      </nav>
+    </aside>
+
+    <div class="overlay" id="overlay" hidden></div>
+  </div>
+
+  <script src="../assets/vendor/mini-marked.js"></script>
+  <script src="../assets/js/app.js" type="module"></script>
+</body>
+</html>
